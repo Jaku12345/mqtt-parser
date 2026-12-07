@@ -49,9 +49,8 @@ int main(){
 	if(rc != 0){
 		printf("Client could not connect to broker! Error Code: %d\n", rc);
 		mosquitto_destroy(mosq);
-		return -1;
+		return 0;
 	}
-	printf("We are now connected to the broker!\n");
 
     for (int i = 0; i < 323; i++) {
         cJSON *root = cJSON_CreateObject();
