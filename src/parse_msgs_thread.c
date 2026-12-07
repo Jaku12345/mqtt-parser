@@ -178,7 +178,6 @@ void *parse_msgs_thread(void *args) {
         sprintf(buff + strlen(buff), "\n");
         
         write(1, buff, strlen(buff));
-        /* Write to a file if user specified one. */
         if (write_to_file) {
             fprintf(fptr, buff);
         }

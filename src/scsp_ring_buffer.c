@@ -22,7 +22,6 @@ bool ring_buffer_push(Scsp_ring_buffer *scsp, struct Message *msg) {
     unsigned head = atomic_load_explicit(&scsp->head, memory_order_acquire);
     unsigned next_tail_val = (tail + 1) & scsp->mask;
     if (next_tail_val == head) {
-        //printf("buffer full\n");
         return false;
     }
 
@@ -38,7 +37,6 @@ bool ring_buffer_pop(Scsp_ring_buffer *scsp, struct Message *msg) {
 
     unsigned tail = atomic_load_explicit(&scsp->tail, memory_order_acquire);
     if (head == tail) {
-        //printf("nothing to read\n");
         return false;
     }
 
