@@ -16,7 +16,6 @@ float float_rand( float min, float max )
     return min + scale * ( max - min );      /* [min, max] */
 }
 
-
 // Source - https://stackoverflow.com/a/17554531
 // Posted by theJPster, modified by community. See post 'Timeline' for change history
 // Retrieved 2026-12-07, License - CC BY-SA 3.0
@@ -39,7 +38,6 @@ unsigned int rand_interval(unsigned int min, unsigned int max)
 }
 
 int main(){
-
 	int rc;
 	struct mosquitto * mosq;
 
