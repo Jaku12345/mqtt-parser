@@ -1,4 +1,3 @@
-//NOTE: these should prob not repeat with main
 #include <stdio.h>
 #include <stdatomic.h>
 #include <string.h>
